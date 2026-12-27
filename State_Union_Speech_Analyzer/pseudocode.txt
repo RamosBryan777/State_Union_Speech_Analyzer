@@ -1,0 +1,53 @@
+PROGRAM: State of the Union Speech Analyzer
+
+BEGIN
+
+    DISPLAY welcome message
+
+    SET speech filename to "Kennedy_1962.txt"
+
+    OPEN the speech text file
+
+    READ the complete speech
+
+    IF the speech file is empty THEN
+    DISPLAY an error message
+    STOP
+    END IF
+
+    CONVERT all words to lowercase
+
+    EXTRACT words from the speech
+
+    COUNT the total number of words
+
+    COUNT the total number of characters
+
+    COUNT characters without whitespace
+
+    CALCULATE average word length
+
+    IDENTIFY sentences using punctuation
+
+    COUNT the total number of sentences
+
+    CALCULATE average sentence length
+
+    COUNT the frequency of each word
+
+    IDENTIFY the ten longest unique words
+
+    DISPLAY speech statistics
+
+    DISPLAY the ten longest words
+
+    DISPLAY the twenty most frequent words
+
+    CREATE an analysis report
+
+    SAVE all statistics and complete word
+    frequency distribution to the report
+
+    DISPLAY completion message
+
+END
